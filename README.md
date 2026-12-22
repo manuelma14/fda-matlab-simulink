@@ -7,7 +7,7 @@
 ![Root Locus](https://img.shields.io/badge/Analysis-Root%20Locus-00695C?style=for-the-badge)
 ![Completed](https://img.shields.io/badge/Completed-2E7D32?style=for-the-badge&logo=checkmarx&logoColor=white)
 
-Este repositorio recopila las memorias en formato PDF de las prácticas realizadas en la asignatura de **Fundamentos de la Automática**. El objetivo de estas sesiones es aplicar los conceptos teóricos del control clásico mediante simulación y herramientas de análisis en **MATLAB** y **Simulink**.
+Este repositorio recopila las memorias en formato PDF y mlx de las prácticas realizadas en la asignatura de **Fundamentos de la Automática**. El objetivo de estas sesiones es aplicar los conceptos teóricos del control clásico mediante simulación y herramientas de análisis en **MATLAB** y **Simulink**.
 
 ## Contenido del Repositorio
 
