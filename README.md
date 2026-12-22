@@ -1,5 +1,12 @@
 # Fundamentos de la Automática (MATLAB & Simulink)
 
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
+![Simulink](https://img.shields.io/badge/Simulink-D97706?style=for-the-badge&logo=mathworks&logoColor=white)
+![Control](https://img.shields.io/badge/Control-PID-6A1B9A?style=for-the-badge)
+![Transfer Functions](https://img.shields.io/badge/Modeling-Transfer%20Functions-5C6BC0?style=for-the-badge)
+![Root Locus](https://img.shields.io/badge/Analysis-Root%20Locus-00695C?style=for-the-badge)
+![Completed](https://img.shields.io/badge/Completed-2E7D32?style=for-the-badge&logo=checkmarx&logoColor=white)
+
 Este repositorio recopila las memorias en formato PDF de las prácticas realizadas en la asignatura de **Fundamentos de la Automática**. El objetivo de estas sesiones es aplicar los conceptos teóricos del control clásico mediante simulación y herramientas de análisis en **MATLAB** y **Simulink**.
 
 ## Contenido del Repositorio
